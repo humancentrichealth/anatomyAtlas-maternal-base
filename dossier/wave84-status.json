@@ -1,0 +1,9 @@
+{
+  "job": "MATERNAL-BASE",
+  "assetId": "urn:qualia:anatomy:medical-atlas:development:maternal:maternal-baseline-gynecoid-pelvic-brim-uterosacral-cardinal-ligaments-and-nonpregnant-to-early-gravid-uterus-skl2:r2",
+  "status": "reviewed-engineering-representative",
+  "clinicalRelease": "held-pending-qualified-review",
+  "scope": "The maternal reference shows the gynecoid brim, uterosacral and cardinal supports, and nonpregnant and early-gravid uterine stages.",
+  "openScope": "Patient-specific brim and ligament variation, perfusion and continuous gestational changes remain open.",
+  "sourceWaveDir": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2"
+}

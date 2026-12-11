@@ -1,0 +1,1788 @@
+{
+  "schema": "grok.anatomy-match/v1",
+  "write_root": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2",
+  "handoff_bytes": 57860,
+  "handoff_sha256": "504954b9d9fbb294c1c7c22bdbd61061e48ece09e27313c0a35150873958ab4b",
+  "checked_at": "2026-11-29T12:10:10.065539+00:00",
+  "claimed": [
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\author.py",
+      "bytes": 71987,
+      "sha256": "562a1d0343091f6be5be78012dcbf128275c2fc50ca0a8702ab75895745519a6",
+      "claimed": "562a1d0343091f6be5be78012dcbf128275c2fc50ca0a8702ab75895745519a6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\pelvic_profiles.py",
+      "bytes": 7720,
+      "sha256": "aefebfb5773e44d756b7b605bde3cb4fd650a5cca81c2e8e2d292f4d7281b807",
+      "claimed": "aefebfb5773e44d756b7b605bde3cb4fd650a5cca81c2e8e2d292f4d7281b807"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\crossings.py",
+      "bytes": 5115,
+      "sha256": "9cbce8df4f527dc690a9fed2652d7fa653cd0d1bc14434cb78922c11351d415b",
+      "claimed": "9cbce8df4f527dc690a9fed2652d7fa653cd0d1bc14434cb78922c11351d415b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\export\\maternal-baseline-gynecoid-pelvic-brim-uterosacral-cardinal-ligaments-and-nonpregnant-to-early-gravid-uterus-skl2.10d",
+      "bytes": 465536,
+      "sha256": "e3310241c1e194551cbd011927f5a02478c44e54bca9552bc7150056eb903e06",
+      "claimed": "e3310241c1e194551cbd011927f5a02478c44e54bca9552bc7150056eb903e06"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\export\\maternal-baseline-gynecoid-pelvic-brim-uterosacral-cardinal-ligaments-and-nonpregnant-to-early-gravid-uterus-skl2.sdfb",
+      "bytes": 318016,
+      "sha256": "20c309c61a850dbc006187d482ce40d0e385e260ddbd0f678030a67b9508fe7b",
+      "claimed": "20c309c61a850dbc006187d482ce40d0e385e260ddbd0f678030a67b9508fe7b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\maternal-baseline-gynecoid-pelvic-brim-uterosacral-cardinal-ligaments-and-nonpregnant-to-early-gravid-uterus-skl2.hmc",
+      "bytes": 10690455,
+      "sha256": "a9f15874bd3ed69ac72407c0db19f0705a4aecd1802297842c77ca039153bdf6",
+      "claimed": "a9f15874bd3ed69ac72407c0db19f0705a4aecd1802297842c77ca039153bdf6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\strict\\maternal-baseline-gynecoid-pelvic-brim-uterosacral-cardinal-ligaments-and-nonpregnant-to-early-gravid-uterus-skl2.hmc",
+      "bytes": 10690455,
+      "sha256": "a9f15874bd3ed69ac72407c0db19f0705a4aecd1802297842c77ca039153bdf6",
+      "claimed": "a9f15874bd3ed69ac72407c0db19f0705a4aecd1802297842c77ca039153bdf6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\semantic-parity.json",
+      "bytes": 234586,
+      "sha256": "ca66fe6ddb7d6cfdcd0b9a979502b01a1f116b6b630e016a28a8800b7149a1ae",
+      "claimed": "ca66fe6ddb7d6cfdcd0b9a979502b01a1f116b6b630e016a28a8800b7149a1ae"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\source-register.json",
+      "bytes": 2208,
+      "sha256": "6e5795fb3e00b5e9d0c796d63f67d1ba7c68ae5486c4d70fbbec20b2a2940e17",
+      "claimed": "6e5795fb3e00b5e9d0c796d63f67d1ba7c68ae5486c4d70fbbec20b2a2940e17"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\canonical-verify.log",
+      "bytes": 7821,
+      "sha256": "6005fd6c2110e5f01292f1a1c50565e74ebe5b092736a9f1be5b1d7250386dd1",
+      "claimed": "6005fd6c2110e5f01292f1a1c50565e74ebe5b092736a9f1be5b1d7250386dd1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\verification.json",
+      "bytes": 126455,
+      "sha256": "f6857e1e5d7aa0ce3c412d5d63cf52db93233260263934661b0d59b16f9f98e1",
+      "claimed": "f6857e1e5d7aa0ce3c412d5d63cf52db93233260263934661b0d59b16f9f98e1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\parameter-ledger.json",
+      "bytes": 2228,
+      "sha256": "3e76aa34100cb1d19a2aeed3c1b36ca46fabde2d1e630c5473c4cfc11becdb9f",
+      "claimed": "3e76aa34100cb1d19a2aeed3c1b36ca46fabde2d1e630c5473c4cfc11becdb9f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\validate.log",
+      "bytes": 7362,
+      "sha256": "4cf6d1bcb78b896b7db80563311a373c190920a340dbe5842ff403492dc76c5a",
+      "claimed": "4cf6d1bcb78b896b7db80563311a373c190920a340dbe5842ff403492dc76c5a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\source.vibe",
+      "bytes": 289607,
+      "sha256": "e62202c7af76acf8897b81b9b4b58b51426d3703e3fdbed5ddb3cac06c148eb2",
+      "claimed": "e62202c7af76acf8897b81b9b4b58b51426d3703e3fdbed5ddb3cac06c148eb2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\element.n3",
+      "bytes": 20884,
+      "sha256": "f2c70313b5771f0f5447561e5614919d14086e08ab90cc7eca9143b297b200e8",
+      "claimed": "f2c70313b5771f0f5447561e5614919d14086e08ab90cc7eca9143b297b200e8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\element.q42",
+      "bytes": 11574,
+      "sha256": "0620e6f8a7293361143ba8d57464af890ffb670d0ee1a3661541a93dbf8c3165",
+      "claimed": "0620e6f8a7293361143ba8d57464af890ffb670d0ee1a3661541a93dbf8c3165"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\maternal-baseline-gynecoid-pelvic-brim-uterosacral-cardinal-ligaments-and-nonpregnant-to-early-gravid-uterus-skl2.q42",
+      "bytes": 11574,
+      "sha256": "f354016fb777b90cdd8049fef4e1be88fc1a125c03d4db8702bdd65d636d9aa7",
+      "claimed": "f354016fb777b90cdd8049fef4e1be88fc1a125c03d4db8702bdd65d636d9aa7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\element.shacl.ttl",
+      "bytes": 1311,
+      "sha256": "9ebde3314608e56fc645ade21d973162024ed280821052a61a99ebe7d18d22f9",
+      "claimed": "9ebde3314608e56fc645ade21d973162024ed280821052a61a99ebe7d18d22f9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\element.shex",
+      "bytes": 422,
+      "sha256": "7f3fb1a7e611f0207210b99454517b1aabaf92231a67cbcba88a5bb7feaa131e",
+      "claimed": "7f3fb1a7e611f0207210b99454517b1aabaf92231a67cbcba88a5bb7feaa131e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\partonomy-rules.n3",
+      "bytes": 528,
+      "sha256": "bf6209543bae1bef0b6f2f280f9631b1e8a2de5991f249e11655f600352c286b",
+      "claimed": "bf6209543bae1bef0b6f2f280f9631b1e8a2de5991f249e11655f600352c286b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\rights\\authorship.n3",
+      "bytes": 654,
+      "sha256": "b2b3b5f64cee755d289f8f6a0d01192ad64b1b15d18a44d6c1bb49b57d49912c",
+      "claimed": "b2b3b5f64cee755d289f8f6a0d01192ad64b1b15d18a44d6c1bb49b57d49912c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\manifest.q42.yaml",
+      "bytes": 4174,
+      "sha256": "df62b47066ac6e5da397950e2050464d7e1714b215a64aa430cbba3c6ca20611",
+      "claimed": "df62b47066ac6e5da397950e2050464d7e1714b215a64aa430cbba3c6ca20611"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\species.md",
+      "bytes": 2752,
+      "sha256": "64c3a563c510bdbc5bfed6e129fa74ae69fc5f48fc603b1b3d176e76ef8cf488",
+      "claimed": "64c3a563c510bdbc5bfed6e129fa74ae69fc5f48fc603b1b3d176e76ef8cf488"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\preview\\front-view-assumed.png",
+      "bytes": 277064,
+      "sha256": "94010fa5900192bccaca1521f766209d6fe9324164a68be92336f96cbce13305",
+      "claimed": "94010fa5900192bccaca1521f766209d6fe9324164a68be92336f96cbce13305"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\preview\\side-view-assumed.png",
+      "bytes": 170715,
+      "sha256": "6f73daca91dea60ed8964d8f993e776ada6f975e1c1f50801d82ed0128ea2c66",
+      "claimed": "6f73daca91dea60ed8964d8f993e776ada6f975e1c1f50801d82ed0128ea2c66"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\preview\\three-quarter-view-assumed.png",
+      "bytes": 159492,
+      "sha256": "424edec16e2be2bc46c79b805acf610d23abb6a6b63cb6b74d2d9f36d3717510",
+      "claimed": "424edec16e2be2bc46c79b805acf610d23abb6a6b63cb6b74d2d9f36d3717510"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\geometry\\anatomy-preview.log",
+      "bytes": 144,
+      "sha256": "09e0c6c3980526fcfaecf4ffe0ae3b10b99ce4bc6b233b3e9a3b12d11df4575b",
+      "claimed": "09e0c6c3980526fcfaecf4ffe0ae3b10b99ce4bc6b233b3e9a3b12d11df4575b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\geometry\\baseline-endometrial-cervical-cast-preview.log",
+      "bytes": 171,
+      "sha256": "27a4e8da2f10651eb4439a68fe34048da770f322daa3059bd49d56c6a6d9e76b",
+      "claimed": "27a4e8da2f10651eb4439a68fe34048da770f322daa3059bd49d56c6a6d9e76b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\geometry\\baseline-suspension-preview.log",
+      "bytes": 156,
+      "sha256": "7082516278a83d95b8a502e61ebab6624fc8705380a221f8ffd6abd7044ba9e9",
+      "claimed": "7082516278a83d95b8a502e61ebab6624fc8705380a221f8ffd6abd7044ba9e9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\geometry\\probe-metrology.json",
+      "bytes": 96065,
+      "sha256": "9312119382a30a872ff4df8f579ec74330965bdf4f72479bcf25781008b0a9c8",
+      "claimed": "9312119382a30a872ff4df8f579ec74330965bdf4f72479bcf25781008b0a9c8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\geometry\\produce.log",
+      "bytes": 354,
+      "sha256": "d7ca20e1a39ff7954ce25c45005fdbe866d4c19dd2d1fe4068030be168a50373",
+      "claimed": "d7ca20e1a39ff7954ce25c45005fdbe866d4c19dd2d1fe4068030be168a50373"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\geometry\\producer-morphology-control-visual.json",
+      "bytes": 1414,
+      "sha256": "64f3fe8255cf767f8d8095a33ebfafe3a07d8ea36405d6445ebfba030f7d2aac",
+      "claimed": "64f3fe8255cf767f8d8095a33ebfafe3a07d8ea36405d6445ebfba030f7d2aac"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\geometry\\producer-native-visual-observations.json",
+      "bytes": 1867,
+      "sha256": "3ca15ec87c0ffdea6e87c3cb27da40b79c2c7d20bf635cd1cc87c75e96fd64e4",
+      "claimed": "3ca15ec87c0ffdea6e87c3cb27da40b79c2c7d20bf635cd1cc87c75e96fd64e4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\geometry\\source-leaf.hmc",
+      "bytes": 1373772,
+      "sha256": "634f995a20cb12294ce03a83bb0e1639bc5c8319155e2b8feeadcc10bed3bf19",
+      "claimed": "634f995a20cb12294ce03a83bb0e1639bc5c8319155e2b8feeadcc10bed3bf19"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\geometry\\source.vibe",
+      "bytes": 289607,
+      "sha256": "e62202c7af76acf8897b81b9b4b58b51426d3703e3fdbed5ddb3cac06c148eb2",
+      "claimed": "e62202c7af76acf8897b81b9b4b58b51426d3703e3fdbed5ddb3cac06c148eb2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\geometry\\anatomy-preview\\front-view-assumed.png",
+      "bytes": 277064,
+      "sha256": "94010fa5900192bccaca1521f766209d6fe9324164a68be92336f96cbce13305",
+      "claimed": "94010fa5900192bccaca1521f766209d6fe9324164a68be92336f96cbce13305"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\geometry\\anatomy-preview\\index.html",
+      "bytes": 832201,
+      "sha256": "c636cd7ff526419cd412c97a40315826881c834ee263e958fd09d0adee802829",
+      "claimed": "c636cd7ff526419cd412c97a40315826881c834ee263e958fd09d0adee802829"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\geometry\\anatomy-preview\\review-receipt.json",
+      "bytes": 3694,
+      "sha256": "274c732bc391e574370cd85ae60c8cfe9d7b7de4273c1878421f68dd8088b2e7",
+      "claimed": "274c732bc391e574370cd85ae60c8cfe9d7b7de4273c1878421f68dd8088b2e7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\geometry\\anatomy-preview\\side-view-assumed.png",
+      "bytes": 170715,
+      "sha256": "6f73daca91dea60ed8964d8f993e776ada6f975e1c1f50801d82ed0128ea2c66",
+      "claimed": "6f73daca91dea60ed8964d8f993e776ada6f975e1c1f50801d82ed0128ea2c66"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\geometry\\anatomy-preview\\three-quarter-view-assumed.png",
+      "bytes": 159492,
+      "sha256": "424edec16e2be2bc46c79b805acf610d23abb6a6b63cb6b74d2d9f36d3717510",
+      "claimed": "424edec16e2be2bc46c79b805acf610d23abb6a6b63cb6b74d2d9f36d3717510"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\geometry\\baseline-endometrial-cervical-cast-preview\\front-view-assumed.png",
+      "bytes": 171019,
+      "sha256": "f977fb2b4f63fa21b0a0457323bc9135b81f475e8be632f9f907fc4c10f4550d",
+      "claimed": "f977fb2b4f63fa21b0a0457323bc9135b81f475e8be632f9f907fc4c10f4550d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\geometry\\baseline-endometrial-cervical-cast-preview\\index.html",
+      "bytes": 653990,
+      "sha256": "8e4dfd2fd74025ceee9a24f403ce7c9f8259ebe7a543ce65c7edc8179a9bdbd1",
+      "claimed": "8e4dfd2fd74025ceee9a24f403ce7c9f8259ebe7a543ce65c7edc8179a9bdbd1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\geometry\\baseline-endometrial-cervical-cast-preview\\review-receipt.json",
+      "bytes": 3795,
+      "sha256": "48ea6b1f1a7c7131c80bfcbd92bd1bbeed68d552c5403e2202a53b4f170cf52a",
+      "claimed": "48ea6b1f1a7c7131c80bfcbd92bd1bbeed68d552c5403e2202a53b4f170cf52a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\geometry\\baseline-endometrial-cervical-cast-preview\\side-view-assumed.png",
+      "bytes": 132226,
+      "sha256": "4853805b7ebbf0aa75a35de8d76c7404f4bdc0031e8b41dadb352a89de07c00e",
+      "claimed": "4853805b7ebbf0aa75a35de8d76c7404f4bdc0031e8b41dadb352a89de07c00e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\geometry\\baseline-endometrial-cervical-cast-preview\\three-quarter-view-assumed.png",
+      "bytes": 170229,
+      "sha256": "2b29537c5848010dcf89c9e626d56083fc3151118494bf5552a532709f184638",
+      "claimed": "2b29537c5848010dcf89c9e626d56083fc3151118494bf5552a532709f184638"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\geometry\\baseline-suspension-preview\\front-view-assumed.png",
+      "bytes": 121931,
+      "sha256": "6955541588c71d47c91431e48b95a832691f54d0e98e27ff80ac09c1cc7cff33",
+      "claimed": "6955541588c71d47c91431e48b95a832691f54d0e98e27ff80ac09c1cc7cff33"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\geometry\\baseline-suspension-preview\\index.html",
+      "bytes": 528343,
+      "sha256": "3fea4b4f38e9fa80bcdaaabf3d63af7d0cebd7bfd932349185da1637badde508",
+      "claimed": "3fea4b4f38e9fa80bcdaaabf3d63af7d0cebd7bfd932349185da1637badde508"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\geometry\\baseline-suspension-preview\\review-receipt.json",
+      "bytes": 3784,
+      "sha256": "d6fd5ded26bfc760ec5bf587fdd4fc15d917b42de053d1f23d61e390962f52c6",
+      "claimed": "d6fd5ded26bfc760ec5bf587fdd4fc15d917b42de053d1f23d61e390962f52c6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\geometry\\baseline-suspension-preview\\side-view-assumed.png",
+      "bytes": 143645,
+      "sha256": "ead794ba7343855dbbe635446d9fce112831dd1bf2a0f2d07746323498ce35d5",
+      "claimed": "ead794ba7343855dbbe635446d9fce112831dd1bf2a0f2d07746323498ce35d5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\geometry\\baseline-suspension-preview\\three-quarter-view-assumed.png",
+      "bytes": 113705,
+      "sha256": "ecc0a0cd3637d40b782c84e3630b2f068953a28565b0a4311c4f01275f5843dd",
+      "claimed": "ecc0a0cd3637d40b782c84e3630b2f068953a28565b0a4311c4f01275f5843dd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\geometry\\export\\anatomy.10d",
+      "bytes": 140992,
+      "sha256": "1d1040308d338673ec29a29b78ee1d61a9e100f78d64a73d277d41031a6a9dea",
+      "claimed": "1d1040308d338673ec29a29b78ee1d61a9e100f78d64a73d277d41031a6a9dea"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\geometry\\export\\baseline-endometrial-cervical-cast.10d",
+      "bytes": 29632,
+      "sha256": "e38191ec0bcee57525c39338e818b60520f28110e61ff3dbc79f843326a4a436",
+      "claimed": "e38191ec0bcee57525c39338e818b60520f28110e61ff3dbc79f843326a4a436"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\geometry\\export\\baseline-endometrial-layer.10d",
+      "bytes": 60736,
+      "sha256": "e41e45e792a46335f02afb58e7addad01fd5b7bb064d22d8602f0b47fa56bcc7",
+      "claimed": "e41e45e792a46335f02afb58e7addad01fd5b7bb064d22d8602f0b47fa56bcc7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\geometry\\export\\baseline-suspension.10d",
+      "bytes": 213568,
+      "sha256": "5194c2858c303eed0e5c672b565b3c8b3c2c17e88a02388246737d4de82786ca",
+      "claimed": "5194c2858c303eed0e5c672b565b3c8b3c2c17e88a02388246737d4de82786ca"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\geometry\\export\\baseline-uterus.10d",
+      "bytes": 58176,
+      "sha256": "48ffa737ada17412ad41df86b6d42bb89e7103fb14d899b18cd37a4697bb634e",
+      "claimed": "48ffa737ada17412ad41df86b6d42bb89e7103fb14d899b18cd37a4697bb634e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\geometry\\export\\ligament-tissue.10d",
+      "bytes": 70656,
+      "sha256": "4235fb99cf5ef8721645d99ce3e78da780f1ec9b80be0a9a6e15a72d4e6b80c7",
+      "claimed": "4235fb99cf5ef8721645d99ce3e78da780f1ec9b80be0a9a6e15a72d4e6b80c7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\geometry\\export\\pelvic-basin.10d",
+      "bytes": 65536,
+      "sha256": "03e60943cbad712f89e855de9281b5b6e24d308b4a439ed0d7cdb6c2a6edec31",
+      "claimed": "03e60943cbad712f89e855de9281b5b6e24d308b4a439ed0d7cdb6c2a6edec31"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\geometry\\stages\\ga06-uterine-dissection-preview.log",
+      "bytes": 167,
+      "sha256": "a9a1b28c533a90add9012d93ccfbd4cf41c2cde62db497bdd53f342d23fb0b3a",
+      "claimed": "a9a1b28c533a90add9012d93ccfbd4cf41c2cde62db497bdd53f342d23fb0b3a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\geometry\\stages\\ga06-uterine-dissection-preview\\front-view-assumed.png",
+      "bytes": 192943,
+      "sha256": "914ba5d5f1c2590f0a3feab534d995d561c05319869bf735918fae3f90607856",
+      "claimed": "914ba5d5f1c2590f0a3feab534d995d561c05319869bf735918fae3f90607856"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\geometry\\stages\\ga06-uterine-dissection-preview\\index.html",
+      "bytes": 1168684,
+      "sha256": "2f0bf9e371064d9da95494b6086f2afc6ab8656d4a8cf9627405e57fb6912f94",
+      "claimed": "2f0bf9e371064d9da95494b6086f2afc6ab8656d4a8cf9627405e57fb6912f94"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\geometry\\stages\\ga06-uterine-dissection-preview\\review-receipt.json",
+      "bytes": 3781,
+      "sha256": "c4217e6811f9d7a28aa0bcddbbe80c1d000568ec4c93a2b0f81293c3bcfc45a1",
+      "claimed": "c4217e6811f9d7a28aa0bcddbbe80c1d000568ec4c93a2b0f81293c3bcfc45a1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\geometry\\stages\\ga06-uterine-dissection-preview\\side-view-assumed.png",
+      "bytes": 389428,
+      "sha256": "a6ce804c71a0baf35e35c1b5bf01c082d2b76a8b36ab551f2aab41a52c984c1e",
+      "claimed": "a6ce804c71a0baf35e35c1b5bf01c082d2b76a8b36ab551f2aab41a52c984c1e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\geometry\\stages\\ga06-uterine-dissection-preview\\three-quarter-view-assumed.png",
+      "bytes": 277141,
+      "sha256": "6961b67a26a95f3327d2499e7387200042620d78430a76290a7ef80a6517e705",
+      "claimed": "6961b67a26a95f3327d2499e7387200042620d78430a76290a7ef80a6517e705"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\geometry\\export\\controls\\coronal-cardinal-ligament-sling.10d",
+      "bytes": 100224,
+      "sha256": "9fbaa6855b67003b4ad9ddfeaaf17683b20879a1f00d278c91d2a9ce841bd901",
+      "claimed": "9fbaa6855b67003b4ad9ddfeaaf17683b20879a1f00d278c91d2a9ce841bd901"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\geometry\\export\\controls\\midsagittal-pelvic-brim-uterus.10d",
+      "bytes": 83392,
+      "sha256": "6d72e9bd3974f46ba7c629e4566d55f3725b37b6e727368a7d0cd54b6099e436",
+      "claimed": "6d72e9bd3974f46ba7c629e4566d55f3725b37b6e727368a7d0cd54b6099e436"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\geometry\\export\\ligaments\\left-cardinal.10d",
+      "bytes": 9472,
+      "sha256": "f03746cd26857afe0cce5ebc7661edc8d268118add998fa13695969e39472309",
+      "claimed": "f03746cd26857afe0cce5ebc7661edc8d268118add998fa13695969e39472309"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\geometry\\export\\ligaments\\left-uterosacral.10d",
+      "bytes": 9472,
+      "sha256": "a14cf3ad8a911ecb7abcef0c1f8b36c52dbfa7e4da0ae7f312f90a6bdd2aee96",
+      "claimed": "a14cf3ad8a911ecb7abcef0c1f8b36c52dbfa7e4da0ae7f312f90a6bdd2aee96"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\geometry\\export\\ligaments\\right-cardinal.10d",
+      "bytes": 9472,
+      "sha256": "6220b336463c1f87d05e3704bbd3fe4926527b7088b6cab195d9ee0c53503e68",
+      "claimed": "6220b336463c1f87d05e3704bbd3fe4926527b7088b6cab195d9ee0c53503e68"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\geometry\\export\\ligaments\\right-uterosacral.10d",
+      "bytes": 9472,
+      "sha256": "8ab580e04c12941e6e823eb00f8561781700764fa998e19c9400a18dd78ae496",
+      "claimed": "8ab580e04c12941e6e823eb00f8561781700764fa998e19c9400a18dd78ae496"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\geometry\\export\\stages\\ga06-gestational-sac-cast.10d",
+      "bytes": 16064,
+      "sha256": "f8a1dbdf2162cb77211ba2f35956c399ac357b73250c59eea63dac33b97c1785",
+      "claimed": "f8a1dbdf2162cb77211ba2f35956c399ac357b73250c59eea63dac33b97c1785"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\geometry\\export\\stages\\ga06-uterine-dissection.10d",
+      "bytes": 56000,
+      "sha256": "783e79439be56b52fd2604641609f48cc7efb86f21fd1f642cdd768b055b5755",
+      "claimed": "783e79439be56b52fd2604641609f48cc7efb86f21fd1f642cdd768b055b5755"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\geometry\\export\\stages\\ga06-uterine-wall.10d",
+      "bytes": 72320,
+      "sha256": "d1c684a50bee8bf1706ff832f55fa6c82f013647886fcc0d2e6ffa656f769d1a",
+      "claimed": "d1c684a50bee8bf1706ff832f55fa6c82f013647886fcc0d2e6ffa656f769d1a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\section-sources\\pelvic\\field-target-readback.json",
+      "bytes": 3552,
+      "sha256": "28828843b3430ffad404a4092f6af80738146491ee7de3615e2714cad32350dc",
+      "claimed": "28828843b3430ffad404a4092f6af80738146491ee7de3615e2714cad32350dc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\section-sources\\pelvic\\produce.log",
+      "bytes": 443,
+      "sha256": "bd0525f596843cc9e71be6343f713e1771b54122719ca02d642c52775b207184",
+      "claimed": "bd0525f596843cc9e71be6343f713e1771b54122719ca02d642c52775b207184"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\section-sources\\pelvic\\source-leaf.hmc",
+      "bytes": 1768788,
+      "sha256": "0171211df6600cba81aa58e6a51d0acd28798fcb1c91555362781a606c3f6d98",
+      "claimed": "0171211df6600cba81aa58e6a51d0acd28798fcb1c91555362781a606c3f6d98"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\section-sources\\pelvic\\source.vibe",
+      "bytes": 177015,
+      "sha256": "900e453f8284cf95050dc0027a006928ab995a50e2f588294f69d74c532f6d02",
+      "claimed": "900e453f8284cf95050dc0027a006928ab995a50e2f588294f69d74c532f6d02"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\section-sources\\uterine\\field-target-readback.json",
+      "bytes": 2849,
+      "sha256": "14b7a30c8aa12738375ad494eb9b79da65ca77ed344dadf6b215359b6134e281",
+      "claimed": "14b7a30c8aa12738375ad494eb9b79da65ca77ed344dadf6b215359b6134e281"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\section-sources\\uterine\\produce.log",
+      "bytes": 457,
+      "sha256": "8005f4630526e1b5e3d6a6bd92ff1ea2d2439e89556a22e0aa0bcbb2fcb87cc6",
+      "claimed": "8005f4630526e1b5e3d6a6bd92ff1ea2d2439e89556a22e0aa0bcbb2fcb87cc6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\section-sources\\uterine\\source-leaf.hmc",
+      "bytes": 2288057,
+      "sha256": "ed9c1b6e06495f5da3001e0e69c3c36dd1f5ac4c408cd6adf9e507b098a62621",
+      "claimed": "ed9c1b6e06495f5da3001e0e69c3c36dd1f5ac4c408cd6adf9e507b098a62621"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\section-sources\\uterine\\source.vibe",
+      "bytes": 63030,
+      "sha256": "63aab5c4a25c88fb8b5095a68ab427e4458d84bf34f54fc78398292008ef6352",
+      "claimed": "63aab5c4a25c88fb8b5095a68ab427e4458d84bf34f54fc78398292008ef6352"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\section-sources\\uterine\\export\\baseline-endometrial-endocervical-lumen.10d",
+      "bytes": 1127296,
+      "sha256": "85e4445099f9a5ee52987e912577145cea1ead04ce83adf3fa3b439ae343e415",
+      "claimed": "85e4445099f9a5ee52987e912577145cea1ead04ce83adf3fa3b439ae343e415"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\section-sources\\uterine\\export\\baseline-endometrial-endocervical-lumen.sdfb",
+      "bytes": 1067968,
+      "sha256": "9c325f46e5a41eff37fb67478eeae52978cf9c650eb725504c04c4b89b012066",
+      "claimed": "9c325f46e5a41eff37fb67478eeae52978cf9c650eb725504c04c4b89b012066"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\section-sources\\uterine\\export\\sections\\coronal-cardinal-ligament-sling.json",
+      "bytes": 1354,
+      "sha256": "a0cae09c3e679276628db91344eb69f51cb954e48d1f32727aa07570a41282ad",
+      "claimed": "a0cae09c3e679276628db91344eb69f51cb954e48d1f32727aa07570a41282ad"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\section-sources\\uterine\\export\\sections\\midsagittal-pelvic-brim-uterus.json",
+      "bytes": 1355,
+      "sha256": "c7fe5cb4451d5d0f96b0f2c45537c68400bf21017c715b5d9f69c11f7751ae2c",
+      "claimed": "c7fe5cb4451d5d0f96b0f2c45537c68400bf21017c715b5d9f69c11f7751ae2c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\section-sources\\pelvic\\export\\maternal-baseline-gynecoid-pelvic-brim-uterosacral-cardinal-ligaments-and-nonpregnant-to-early-gravid-uterus-skl2.10d",
+      "bytes": 465536,
+      "sha256": "e3310241c1e194551cbd011927f5a02478c44e54bca9552bc7150056eb903e06",
+      "claimed": "e3310241c1e194551cbd011927f5a02478c44e54bca9552bc7150056eb903e06"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\section-sources\\pelvic\\export\\maternal-baseline-gynecoid-pelvic-brim-uterosacral-cardinal-ligaments-and-nonpregnant-to-early-gravid-uterus-skl2.sdfb",
+      "bytes": 318016,
+      "sha256": "20c309c61a850dbc006187d482ce40d0e385e260ddbd0f678030a67b9508fe7b",
+      "claimed": "20c309c61a850dbc006187d482ce40d0e385e260ddbd0f678030a67b9508fe7b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\section-sources\\pelvic\\export\\maternal-true-pelvic-cavity-lumen.10d",
+      "bytes": 460160,
+      "sha256": "1c251e2b6df43af1037998ac925764df4a2f1e7f1c369a6353351022ec37cf93",
+      "claimed": "1c251e2b6df43af1037998ac925764df4a2f1e7f1c369a6353351022ec37cf93"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\section-sources\\pelvic\\export\\maternal-true-pelvic-cavity-lumen.sdfb",
+      "bytes": 318016,
+      "sha256": "20c309c61a850dbc006187d482ce40d0e385e260ddbd0f678030a67b9508fe7b",
+      "claimed": "20c309c61a850dbc006187d482ce40d0e385e260ddbd0f678030a67b9508fe7b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\section-sources\\pelvic\\export\\sections\\axial-obstetric-conjugate.json",
+      "bytes": 1363,
+      "sha256": "485c903e509b2af43fd195c6fcd5384bee1c2b18d6cf660beab0044a37d0e009",
+      "claimed": "485c903e509b2af43fd195c6fcd5384bee1c2b18d6cf660beab0044a37d0e009"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\supplement-preview\\baseline-endometrial-layer-preview.log",
+      "bytes": 157,
+      "sha256": "8ba97f45fa92acc87453423faec12697dc0db5b4211a7bb5274a787357616024",
+      "claimed": "8ba97f45fa92acc87453423faec12697dc0db5b4211a7bb5274a787357616024"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\supplement-preview\\baseline-suspension-preview.log",
+      "bytes": 150,
+      "sha256": "f62c383206026d1346697c6ca76a6f5781a80e3cd150fcd8e5abfab3c5d978cb",
+      "claimed": "f62c383206026d1346697c6ca76a6f5781a80e3cd150fcd8e5abfab3c5d978cb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\supplement-preview\\superior-inlet-shot-recipe.json",
+      "bytes": 774,
+      "sha256": "12232a1e552d53389f4d3beface386ca875b4c6344587253a42d26aa557fbf64",
+      "claimed": "12232a1e552d53389f4d3beface386ca875b4c6344587253a42d26aa557fbf64"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\supplement-preview\\superior-inlet-shot.log",
+      "bytes": 135,
+      "sha256": "b27cd66a41400595664f92feba1381c1170274eeabf6e7ab572f9c8e6f0001af",
+      "claimed": "b27cd66a41400595664f92feba1381c1170274eeabf6e7ab572f9c8e6f0001af"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\supplement-preview\\superior-inlet.shot",
+      "bytes": 357,
+      "sha256": "c148639433bfbfd701d0d0336b3e77fc856b20ca425fa1e3c296ca0c7ce4550e",
+      "claimed": "c148639433bfbfd701d0d0336b3e77fc856b20ca425fa1e3c296ca0c7ce4550e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\supplement-preview\\baseline-endometrial-layer\\front-view-assumed.png",
+      "bytes": 236310,
+      "sha256": "49f882d7ba9d5aec356f7d46a275356ffe10489fd9c2b456e26b114938d05b83",
+      "claimed": "49f882d7ba9d5aec356f7d46a275356ffe10489fd9c2b456e26b114938d05b83"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\supplement-preview\\baseline-endometrial-layer\\index.html",
+      "bytes": 758286,
+      "sha256": "a17c28256f37dcf008f4264a00c5268c74beb00bb010bf77ca0497ec81a5df2a",
+      "claimed": "a17c28256f37dcf008f4264a00c5268c74beb00bb010bf77ca0497ec81a5df2a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\supplement-preview\\baseline-endometrial-layer\\review-receipt.json",
+      "bytes": 3758,
+      "sha256": "1b7be57386a0b607f1233622e56907bf09e2eaa2cf97d5c5abf3a34ad43fd679",
+      "claimed": "1b7be57386a0b607f1233622e56907bf09e2eaa2cf97d5c5abf3a34ad43fd679"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\supplement-preview\\baseline-endometrial-layer\\side-view-assumed.png",
+      "bytes": 153788,
+      "sha256": "25e741a5a9ed806a08cf462552bcaddee419983b7448db56940f61a4a9d6fc82",
+      "claimed": "25e741a5a9ed806a08cf462552bcaddee419983b7448db56940f61a4a9d6fc82"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\supplement-preview\\baseline-endometrial-layer\\three-quarter-view-assumed.png",
+      "bytes": 161683,
+      "sha256": "aedd5b18a1d994d2ef95041e4c2301acaf64ad515d319bb8d50d042e8105d0b6",
+      "claimed": "aedd5b18a1d994d2ef95041e4c2301acaf64ad515d319bb8d50d042e8105d0b6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\supplement-preview\\baseline-suspension\\front-view-assumed.png",
+      "bytes": 121931,
+      "sha256": "6955541588c71d47c91431e48b95a832691f54d0e98e27ff80ac09c1cc7cff33",
+      "claimed": "6955541588c71d47c91431e48b95a832691f54d0e98e27ff80ac09c1cc7cff33"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\supplement-preview\\baseline-suspension\\index.html",
+      "bytes": 528274,
+      "sha256": "5d236cd7f35ed2e3b9e6aeff18e315df63eff396eabcc73e05767eea835cce8d",
+      "claimed": "5d236cd7f35ed2e3b9e6aeff18e315df63eff396eabcc73e05767eea835cce8d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\supplement-preview\\baseline-suspension\\review-receipt.json",
+      "bytes": 3766,
+      "sha256": "514bf57a7ebc67d1ce1b72b73cf4744e43e29080c39f6f1b8cb1a4751f01b8b0",
+      "claimed": "514bf57a7ebc67d1ce1b72b73cf4744e43e29080c39f6f1b8cb1a4751f01b8b0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\supplement-preview\\baseline-suspension\\side-view-assumed.png",
+      "bytes": 143645,
+      "sha256": "ead794ba7343855dbbe635446d9fce112831dd1bf2a0f2d07746323498ce35d5",
+      "claimed": "ead794ba7343855dbbe635446d9fce112831dd1bf2a0f2d07746323498ce35d5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\supplement-preview\\baseline-suspension\\three-quarter-view-assumed.png",
+      "bytes": 113705,
+      "sha256": "ecc0a0cd3637d40b782c84e3630b2f068953a28565b0a4311c4f01275f5843dd",
+      "claimed": "ecc0a0cd3637d40b782c84e3630b2f068953a28565b0a4311c4f01275f5843dd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\supplement-preview\\controls\\coronal-cardinal-ligament-sling-preview.log",
+      "bytes": 171,
+      "sha256": "0c5c3b4ac8f4e44a31534d31022ea4eb63a9297ba8b980922d054292a0d67438",
+      "claimed": "0c5c3b4ac8f4e44a31534d31022ea4eb63a9297ba8b980922d054292a0d67438"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\supplement-preview\\controls\\midsagittal-pelvic-brim-uterus-preview.log",
+      "bytes": 170,
+      "sha256": "18cb27a034bc89fea6157ec97ece746c179e500d92ef4213691c8e3358dffde8",
+      "claimed": "18cb27a034bc89fea6157ec97ece746c179e500d92ef4213691c8e3358dffde8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\supplement-preview\\stages\\ga06-gestational-sac-cast-preview.log",
+      "bytes": 163,
+      "sha256": "438c01ccc1955fb43100bcc3e13891aadb407a47cfb886e92eacbdbc091821ee",
+      "claimed": "438c01ccc1955fb43100bcc3e13891aadb407a47cfb886e92eacbdbc091821ee"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\supplement-preview\\stages\\ga06-uterine-dissection-preview.log",
+      "bytes": 161,
+      "sha256": "585cbaeb1e1823fde1da86f516a6c6d22fb5177b1465c0526f0ecfe4e192b5b5",
+      "claimed": "585cbaeb1e1823fde1da86f516a6c6d22fb5177b1465c0526f0ecfe4e192b5b5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\supplement-preview\\superior-inlet\\frame-0000.png",
+      "bytes": 93580,
+      "sha256": "7693eb1e8356f0ca1ebda9787fc4ee25db73df6ffe8e52c54227d89085391c54",
+      "claimed": "7693eb1e8356f0ca1ebda9787fc4ee25db73df6ffe8e52c54227d89085391c54"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\supplement-preview\\superior-inlet\\index.html",
+      "bytes": 145840,
+      "sha256": "2fec5e243fa44ed16899fbd1e4202f182949c15d7e68c0418cd6b2779bb504c4",
+      "claimed": "2fec5e243fa44ed16899fbd1e4202f182949c15d7e68c0418cd6b2779bb504c4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\supplement-preview\\superior-inlet\\review-receipt.json",
+      "bytes": 3358,
+      "sha256": "25204923408ee3b2cfacd5705056bc28677a508e919d69a0e90bd17de35e4b77",
+      "claimed": "25204923408ee3b2cfacd5705056bc28677a508e919d69a0e90bd17de35e4b77"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\supplement-preview\\stages\\ga06-gestational-sac-cast\\front-view-assumed.png",
+      "bytes": 205592,
+      "sha256": "fe4ced44cab015b03a3d92913eba8e27d0ed4ae2b9f91147a677666b11bdfeea",
+      "claimed": "fe4ced44cab015b03a3d92913eba8e27d0ed4ae2b9f91147a677666b11bdfeea"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\supplement-preview\\stages\\ga06-gestational-sac-cast\\index.html",
+      "bytes": 847288,
+      "sha256": "0c08b3770294c539548c83b1497b49d8c7e6bfa30d3dde8cf40c39136f1b2b27",
+      "claimed": "0c08b3770294c539548c83b1497b49d8c7e6bfa30d3dde8cf40c39136f1b2b27"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\supplement-preview\\stages\\ga06-gestational-sac-cast\\review-receipt.json",
+      "bytes": 3762,
+      "sha256": "2aa7f869fac9817abf54a8f9bc4dce6130b22141323fb646eff419825090244a",
+      "claimed": "2aa7f869fac9817abf54a8f9bc4dce6130b22141323fb646eff419825090244a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\supplement-preview\\stages\\ga06-gestational-sac-cast\\side-view-assumed.png",
+      "bytes": 196760,
+      "sha256": "499514e7b3728fe7363868735ce79295cc7f7adca98279a42487842b99171048",
+      "claimed": "499514e7b3728fe7363868735ce79295cc7f7adca98279a42487842b99171048"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\supplement-preview\\stages\\ga06-gestational-sac-cast\\three-quarter-view-assumed.png",
+      "bytes": 216163,
+      "sha256": "125ac782ae2130d4801776a1ade700d15ea1f27595db02b35e6f71f9e1ec27e5",
+      "claimed": "125ac782ae2130d4801776a1ade700d15ea1f27595db02b35e6f71f9e1ec27e5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\supplement-preview\\stages\\ga06-uterine-dissection\\front-view-assumed.png",
+      "bytes": 192943,
+      "sha256": "914ba5d5f1c2590f0a3feab534d995d561c05319869bf735918fae3f90607856",
+      "claimed": "914ba5d5f1c2590f0a3feab534d995d561c05319869bf735918fae3f90607856"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\supplement-preview\\stages\\ga06-uterine-dissection\\index.html",
+      "bytes": 1168615,
+      "sha256": "b7806f839f276ab01f5197ee72048b8586958051a1676212e1ff5ec1fead29ea",
+      "claimed": "b7806f839f276ab01f5197ee72048b8586958051a1676212e1ff5ec1fead29ea"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\supplement-preview\\stages\\ga06-uterine-dissection\\review-receipt.json",
+      "bytes": 3763,
+      "sha256": "737738dd8d82fb0ae8bd0f42c23636445cf9c546b7f191d72c9ef7c8b11c16e4",
+      "claimed": "737738dd8d82fb0ae8bd0f42c23636445cf9c546b7f191d72c9ef7c8b11c16e4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\supplement-preview\\stages\\ga06-uterine-dissection\\side-view-assumed.png",
+      "bytes": 389428,
+      "sha256": "a6ce804c71a0baf35e35c1b5bf01c082d2b76a8b36ab551f2aab41a52c984c1e",
+      "claimed": "a6ce804c71a0baf35e35c1b5bf01c082d2b76a8b36ab551f2aab41a52c984c1e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\supplement-preview\\stages\\ga06-uterine-dissection\\three-quarter-view-assumed.png",
+      "bytes": 277141,
+      "sha256": "6961b67a26a95f3327d2499e7387200042620d78430a76290a7ef80a6517e705",
+      "claimed": "6961b67a26a95f3327d2499e7387200042620d78430a76290a7ef80a6517e705"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\supplement-preview\\controls\\coronal-cardinal-ligament-sling\\front-view-assumed.png",
+      "bytes": 374476,
+      "sha256": "077ee7ac8601bdb6e19a7a4382a6fd7a8329e7c127df1b7f4f93b19739cb57a0",
+      "claimed": "077ee7ac8601bdb6e19a7a4382a6fd7a8329e7c127df1b7f4f93b19739cb57a0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\supplement-preview\\controls\\coronal-cardinal-ligament-sling\\index.html",
+      "bytes": 1113943,
+      "sha256": "83568ad9f576d416d085f1291c060808d7b9df65af3403b5bafe05d1da5aabdb",
+      "claimed": "83568ad9f576d416d085f1291c060808d7b9df65af3403b5bafe05d1da5aabdb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\supplement-preview\\controls\\coronal-cardinal-ligament-sling\\review-receipt.json",
+      "bytes": 3768,
+      "sha256": "00166f7218c3c8787400064590d9133cc0b3752814fd6808c36d75513fb35b84",
+      "claimed": "00166f7218c3c8787400064590d9133cc0b3752814fd6808c36d75513fb35b84"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\supplement-preview\\controls\\coronal-cardinal-ligament-sling\\side-view-assumed.png",
+      "bytes": 153957,
+      "sha256": "1163cfb1f518cf4cd751548efbef8e1f7a79e6e551e194d17c2ea793834572cd",
+      "claimed": "1163cfb1f518cf4cd751548efbef8e1f7a79e6e551e194d17c2ea793834572cd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\supplement-preview\\controls\\coronal-cardinal-ligament-sling\\three-quarter-view-assumed.png",
+      "bytes": 290052,
+      "sha256": "4f090858c7b9bda702932df8eed458e204faa459bc69f7d91111bc3a711c44a5",
+      "claimed": "4f090858c7b9bda702932df8eed458e204faa459bc69f7d91111bc3a711c44a5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\supplement-preview\\controls\\midsagittal-pelvic-brim-uterus\\front-view-assumed.png",
+      "bytes": 283299,
+      "sha256": "fbae9552a6ae97c1178147b00c572964de32fae97ff74aea2217a8899ed6db82",
+      "claimed": "fbae9552a6ae97c1178147b00c572964de32fae97ff74aea2217a8899ed6db82"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\supplement-preview\\controls\\midsagittal-pelvic-brim-uterus\\index.html",
+      "bytes": 1153258,
+      "sha256": "288bbb3d56e644a04420f0e6b7dd644d37e221c387971041f95a90c44a955e06",
+      "claimed": "288bbb3d56e644a04420f0e6b7dd644d37e221c387971041f95a90c44a955e06"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\supplement-preview\\controls\\midsagittal-pelvic-brim-uterus\\review-receipt.json",
+      "bytes": 3775,
+      "sha256": "c188ed1944b76ab1efdb61865580189077c2bc106d173d28175fbe65cddca514",
+      "claimed": "c188ed1944b76ab1efdb61865580189077c2bc106d173d28175fbe65cddca514"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\supplement-preview\\controls\\midsagittal-pelvic-brim-uterus\\side-view-assumed.png",
+      "bytes": 355941,
+      "sha256": "ebe8d30c0f1ceb0e74ca9c85a21681168110f6ba3207ae635b37a4254ded1b92",
+      "claimed": "ebe8d30c0f1ceb0e74ca9c85a21681168110f6ba3207ae635b37a4254ded1b92"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\supplement-preview\\controls\\midsagittal-pelvic-brim-uterus\\three-quarter-view-assumed.png",
+      "bytes": 208729,
+      "sha256": "b037347a129f4573f02cd7210b8584767064dc56f6dd9dca43069c9fbe813656",
+      "claimed": "b037347a129f4573f02cd7210b8584767064dc56f6dd9dca43069c9fbe813656"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\export\\baseline-endometrial-cervical-cast.10d",
+      "bytes": 29632,
+      "sha256": "e38191ec0bcee57525c39338e818b60520f28110e61ff3dbc79f843326a4a436",
+      "claimed": "e38191ec0bcee57525c39338e818b60520f28110e61ff3dbc79f843326a4a436"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\export\\baseline-endometrial-endocervical-lumen.10d",
+      "bytes": 1127296,
+      "sha256": "85e4445099f9a5ee52987e912577145cea1ead04ce83adf3fa3b439ae343e415",
+      "claimed": "85e4445099f9a5ee52987e912577145cea1ead04ce83adf3fa3b439ae343e415"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\export\\baseline-endometrial-endocervical-lumen.sdfb",
+      "bytes": 1067968,
+      "sha256": "9c325f46e5a41eff37fb67478eeae52978cf9c650eb725504c04c4b89b012066",
+      "claimed": "9c325f46e5a41eff37fb67478eeae52978cf9c650eb725504c04c4b89b012066"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\export\\baseline-endometrial-layer.10d",
+      "bytes": 60736,
+      "sha256": "e41e45e792a46335f02afb58e7addad01fd5b7bb064d22d8602f0b47fa56bcc7",
+      "claimed": "e41e45e792a46335f02afb58e7addad01fd5b7bb064d22d8602f0b47fa56bcc7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\export\\baseline-suspension.10d",
+      "bytes": 213568,
+      "sha256": "5194c2858c303eed0e5c672b565b3c8b3c2c17e88a02388246737d4de82786ca",
+      "claimed": "5194c2858c303eed0e5c672b565b3c8b3c2c17e88a02388246737d4de82786ca"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\export\\baseline-uterus.10d",
+      "bytes": 58176,
+      "sha256": "48ffa737ada17412ad41df86b6d42bb89e7103fb14d899b18cd37a4697bb634e",
+      "claimed": "48ffa737ada17412ad41df86b6d42bb89e7103fb14d899b18cd37a4697bb634e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\export\\ligament-tissue.10d",
+      "bytes": 70656,
+      "sha256": "4235fb99cf5ef8721645d99ce3e78da780f1ec9b80be0a9a6e15a72d4e6b80c7",
+      "claimed": "4235fb99cf5ef8721645d99ce3e78da780f1ec9b80be0a9a6e15a72d4e6b80c7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\export\\manifest.q42.yaml",
+      "bytes": 4174,
+      "sha256": "df62b47066ac6e5da397950e2050464d7e1714b215a64aa430cbba3c6ca20611",
+      "claimed": "df62b47066ac6e5da397950e2050464d7e1714b215a64aa430cbba3c6ca20611"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\export\\maternal-true-pelvic-cavity-lumen.10d",
+      "bytes": 460160,
+      "sha256": "1c251e2b6df43af1037998ac925764df4a2f1e7f1c369a6353351022ec37cf93",
+      "claimed": "1c251e2b6df43af1037998ac925764df4a2f1e7f1c369a6353351022ec37cf93"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\export\\maternal-true-pelvic-cavity-lumen.sdfb",
+      "bytes": 318016,
+      "sha256": "20c309c61a850dbc006187d482ce40d0e385e260ddbd0f678030a67b9508fe7b",
+      "claimed": "20c309c61a850dbc006187d482ce40d0e385e260ddbd0f678030a67b9508fe7b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\export\\pelvic-basin.10d",
+      "bytes": 65536,
+      "sha256": "03e60943cbad712f89e855de9281b5b6e24d308b4a439ed0d7cdb6c2a6edec31",
+      "claimed": "03e60943cbad712f89e855de9281b5b6e24d308b4a439ed0d7cdb6c2a6edec31"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\export\\species.md",
+      "bytes": 2752,
+      "sha256": "64c3a563c510bdbc5bfed6e129fa74ae69fc5f48fc603b1b3d176e76ef8cf488",
+      "claimed": "64c3a563c510bdbc5bfed6e129fa74ae69fc5f48fc603b1b3d176e76ef8cf488"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\export\\authoring\\section-source-0.vibe",
+      "bytes": 177015,
+      "sha256": "900e453f8284cf95050dc0027a006928ab995a50e2f588294f69d74c532f6d02",
+      "claimed": "900e453f8284cf95050dc0027a006928ab995a50e2f588294f69d74c532f6d02"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\export\\authoring\\section-source-1.vibe",
+      "bytes": 63030,
+      "sha256": "63aab5c4a25c88fb8b5095a68ab427e4458d84bf34f54fc78398292008ef6352",
+      "claimed": "63aab5c4a25c88fb8b5095a68ab427e4458d84bf34f54fc78398292008ef6352"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\export\\authoring\\source.vibe",
+      "bytes": 289607,
+      "sha256": "e62202c7af76acf8897b81b9b4b58b51426d3703e3fdbed5ddb3cac06c148eb2",
+      "claimed": "e62202c7af76acf8897b81b9b4b58b51426d3703e3fdbed5ddb3cac06c148eb2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\export\\controls\\coronal-cardinal-ligament-sling.10d",
+      "bytes": 100224,
+      "sha256": "9fbaa6855b67003b4ad9ddfeaaf17683b20879a1f00d278c91d2a9ce841bd901",
+      "claimed": "9fbaa6855b67003b4ad9ddfeaaf17683b20879a1f00d278c91d2a9ce841bd901"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\export\\controls\\midsagittal-pelvic-brim-uterus.10d",
+      "bytes": 83392,
+      "sha256": "6d72e9bd3974f46ba7c629e4566d55f3725b37b6e727368a7d0cd54b6099e436",
+      "claimed": "6d72e9bd3974f46ba7c629e4566d55f3725b37b6e727368a7d0cd54b6099e436"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\export\\ligaments\\left-cardinal.10d",
+      "bytes": 9472,
+      "sha256": "f03746cd26857afe0cce5ebc7661edc8d268118add998fa13695969e39472309",
+      "claimed": "f03746cd26857afe0cce5ebc7661edc8d268118add998fa13695969e39472309"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\export\\ligaments\\left-uterosacral.10d",
+      "bytes": 9472,
+      "sha256": "a14cf3ad8a911ecb7abcef0c1f8b36c52dbfa7e4da0ae7f312f90a6bdd2aee96",
+      "claimed": "a14cf3ad8a911ecb7abcef0c1f8b36c52dbfa7e4da0ae7f312f90a6bdd2aee96"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\export\\ligaments\\right-cardinal.10d",
+      "bytes": 9472,
+      "sha256": "6220b336463c1f87d05e3704bbd3fe4926527b7088b6cab195d9ee0c53503e68",
+      "claimed": "6220b336463c1f87d05e3704bbd3fe4926527b7088b6cab195d9ee0c53503e68"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\export\\ligaments\\right-uterosacral.10d",
+      "bytes": 9472,
+      "sha256": "8ab580e04c12941e6e823eb00f8561781700764fa998e19c9400a18dd78ae496",
+      "claimed": "8ab580e04c12941e6e823eb00f8561781700764fa998e19c9400a18dd78ae496"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\export\\rights\\authorship.n3",
+      "bytes": 654,
+      "sha256": "b2b3b5f64cee755d289f8f6a0d01192ad64b1b15d18a44d6c1bb49b57d49912c",
+      "claimed": "b2b3b5f64cee755d289f8f6a0d01192ad64b1b15d18a44d6c1bb49b57d49912c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\export\\sections\\axial-obstetric-conjugate.json",
+      "bytes": 1363,
+      "sha256": "485c903e509b2af43fd195c6fcd5384bee1c2b18d6cf660beab0044a37d0e009",
+      "claimed": "485c903e509b2af43fd195c6fcd5384bee1c2b18d6cf660beab0044a37d0e009"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\export\\sections\\coronal-cardinal-ligament-sling.json",
+      "bytes": 1354,
+      "sha256": "a0cae09c3e679276628db91344eb69f51cb954e48d1f32727aa07570a41282ad",
+      "claimed": "a0cae09c3e679276628db91344eb69f51cb954e48d1f32727aa07570a41282ad"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\export\\sections\\midsagittal-pelvic-brim-uterus.json",
+      "bytes": 1355,
+      "sha256": "c7fe5cb4451d5d0f96b0f2c45537c68400bf21017c715b5d9f69c11f7751ae2c",
+      "claimed": "c7fe5cb4451d5d0f96b0f2c45537c68400bf21017c715b5d9f69c11f7751ae2c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\export\\semantics\\element.n3",
+      "bytes": 20884,
+      "sha256": "f2c70313b5771f0f5447561e5614919d14086e08ab90cc7eca9143b297b200e8",
+      "claimed": "f2c70313b5771f0f5447561e5614919d14086e08ab90cc7eca9143b297b200e8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\export\\semantics\\element.q42",
+      "bytes": 11574,
+      "sha256": "0620e6f8a7293361143ba8d57464af890ffb670d0ee1a3661541a93dbf8c3165",
+      "claimed": "0620e6f8a7293361143ba8d57464af890ffb670d0ee1a3661541a93dbf8c3165"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\export\\semantics\\element.shacl.ttl",
+      "bytes": 1311,
+      "sha256": "9ebde3314608e56fc645ade21d973162024ed280821052a61a99ebe7d18d22f9",
+      "claimed": "9ebde3314608e56fc645ade21d973162024ed280821052a61a99ebe7d18d22f9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\export\\semantics\\element.shex",
+      "bytes": 422,
+      "sha256": "7f3fb1a7e611f0207210b99454517b1aabaf92231a67cbcba88a5bb7feaa131e",
+      "claimed": "7f3fb1a7e611f0207210b99454517b1aabaf92231a67cbcba88a5bb7feaa131e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\export\\semantics\\maternal-baseline-gynecoid-pelvic-brim-uterosacral-cardinal-ligaments-and-nonpregnant-to-early-gravid-uterus-skl2.q42",
+      "bytes": 11574,
+      "sha256": "f354016fb777b90cdd8049fef4e1be88fc1a125c03d4db8702bdd65d636d9aa7",
+      "claimed": "f354016fb777b90cdd8049fef4e1be88fc1a125c03d4db8702bdd65d636d9aa7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\export\\semantics\\partonomy-rules.n3",
+      "bytes": 528,
+      "sha256": "bf6209543bae1bef0b6f2f280f9631b1e8a2de5991f249e11655f600352c286b",
+      "claimed": "bf6209543bae1bef0b6f2f280f9631b1e8a2de5991f249e11655f600352c286b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\export\\stages\\ga06-gestational-sac-cast.10d",
+      "bytes": 16064,
+      "sha256": "f8a1dbdf2162cb77211ba2f35956c399ac357b73250c59eea63dac33b97c1785",
+      "claimed": "f8a1dbdf2162cb77211ba2f35956c399ac357b73250c59eea63dac33b97c1785"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\export\\stages\\ga06-uterine-dissection.10d",
+      "bytes": 56000,
+      "sha256": "783e79439be56b52fd2604641609f48cc7efb86f21fd1f642cdd768b055b5755",
+      "claimed": "783e79439be56b52fd2604641609f48cc7efb86f21fd1f642cdd768b055b5755"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\export\\stages\\ga06-uterine-wall.10d",
+      "bytes": 72320,
+      "sha256": "d1c684a50bee8bf1706ff832f55fa6c82f013647886fcc0d2e6ffa656f769d1a",
+      "claimed": "d1c684a50bee8bf1706ff832f55fa6c82f013647886fcc0d2e6ffa656f769d1a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\repack.vibe",
+      "bytes": 4365,
+      "sha256": "590492208a10a2e7d0f72bc65def984a24d526aaea9f9967fae8a4aa0ceb48df",
+      "claimed": "590492208a10a2e7d0f72bc65def984a24d526aaea9f9967fae8a4aa0ceb48df"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\repack.log",
+      "bytes": 628,
+      "sha256": "c96720c24924584bc38d500ad8f7384515ca03ed038e16f66df527c1d118eda1",
+      "claimed": "c96720c24924584bc38d500ad8f7384515ca03ed038e16f66df527c1d118eda1"
+    }
+  ],
+  "discovered": [
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-uterine-field-a\\section-sources\\baseline-endometrial-endocervical-lumen\\source-leaf.hmc",
+      "bytes": 2288057,
+      "sha256": "ed9c1b6e06495f5da3001e0e69c3c36dd1f5ac4c408cd6adf9e507b098a62621"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-pelvic-field-g\\section-sources\\maternal-true-pelvic-cavity-lumen\\source-leaf.hmc",
+      "bytes": 1768788,
+      "sha256": "0171211df6600cba81aa58e6a51d0acd28798fcb1c91555362781a606c3f6d98"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-g\\geometry\\source-leaf.hmc",
+      "bytes": 1373772,
+      "sha256": "634f995a20cb12294ce03a83bb0e1639bc5c8319155e2b8feeadcc10bed3bf19"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-f\\geometry\\source-leaf.hmc",
+      "bytes": 1377859,
+      "sha256": "ff0dbeab381dfdb42903a0321431e983a735637564f4137a936df98d5bb2b50a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-e\\geometry\\source-leaf.hmc",
+      "bytes": 1377866,
+      "sha256": "7c199ce3aeb286197e8afcfc9936487dab86eef3d6fb2b9ad7b7f8578869e355"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-d\\geometry\\source-leaf.hmc",
+      "bytes": 1373760,
+      "sha256": "7aa9df0d511de1483949b3be4888302500a495505a598e1b8046a916c0bdda82"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-c\\geometry\\source-leaf.hmc",
+      "bytes": 1394245,
+      "sha256": "a38c5e790ea88ad9c15e2cf62d712f31424545a7ad0875d02c4091bf53821369"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-b\\geometry\\source-leaf.hmc",
+      "bytes": 1394245,
+      "sha256": "6e300134c222faf44c518fc1ff2d951a00041cbf0f87d96500b9844908b3e861"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-a\\geometry\\source-leaf.hmc",
+      "bytes": 1394243,
+      "sha256": "cb81eba85d22771a66fd817506d760f64d499459992d282a49cb32d17afffde3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-copy-path-limit\\section-sources\\baseline-endometrial-endocervical-lumen\\source-leaf.hmc",
+      "bytes": 2288057,
+      "sha256": "ed9c1b6e06495f5da3001e0e69c3c36dd1f5ac4c408cd6adf9e507b098a62621"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-copy-path-limit\\section-sources\\maternal-true-pelvic-cavity-lumen\\source-leaf.hmc",
+      "bytes": 1768788,
+      "sha256": "0171211df6600cba81aa58e6a51d0acd28798fcb1c91555362781a606c3f6d98"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-uterine-field-a\\section-sources\\baseline-endometrial-endocervical-lumen\\export\\baseline-endometrial-endocervical-lumen.10d",
+      "bytes": 1127296,
+      "sha256": "85e4445099f9a5ee52987e912577145cea1ead04ce83adf3fa3b439ae343e415"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-pelvic-field-g\\section-sources\\maternal-true-pelvic-cavity-lumen\\export\\maternal-true-pelvic-cavity-lumen.10d",
+      "bytes": 460160,
+      "sha256": "1c251e2b6df43af1037998ac925764df4a2f1e7f1c369a6353351022ec37cf93"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-g\\geometry\\export\\anatomy.10d",
+      "bytes": 140992,
+      "sha256": "1d1040308d338673ec29a29b78ee1d61a9e100f78d64a73d277d41031a6a9dea"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-g\\geometry\\export\\baseline-endometrial-cervical-cast.10d",
+      "bytes": 29632,
+      "sha256": "e38191ec0bcee57525c39338e818b60520f28110e61ff3dbc79f843326a4a436"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-g\\geometry\\export\\baseline-endometrial-layer.10d",
+      "bytes": 60736,
+      "sha256": "e41e45e792a46335f02afb58e7addad01fd5b7bb064d22d8602f0b47fa56bcc7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-g\\geometry\\export\\baseline-suspension.10d",
+      "bytes": 213568,
+      "sha256": "5194c2858c303eed0e5c672b565b3c8b3c2c17e88a02388246737d4de82786ca"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-g\\geometry\\export\\baseline-uterus.10d",
+      "bytes": 58176,
+      "sha256": "48ffa737ada17412ad41df86b6d42bb89e7103fb14d899b18cd37a4697bb634e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-g\\geometry\\export\\ligament-tissue.10d",
+      "bytes": 70656,
+      "sha256": "4235fb99cf5ef8721645d99ce3e78da780f1ec9b80be0a9a6e15a72d4e6b80c7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-g\\geometry\\export\\pelvic-basin.10d",
+      "bytes": 65536,
+      "sha256": "03e60943cbad712f89e855de9281b5b6e24d308b4a439ed0d7cdb6c2a6edec31"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-g\\geometry\\export\\controls\\coronal-cardinal-ligament-sling.10d",
+      "bytes": 100224,
+      "sha256": "9fbaa6855b67003b4ad9ddfeaaf17683b20879a1f00d278c91d2a9ce841bd901"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-g\\geometry\\export\\controls\\midsagittal-pelvic-brim-uterus.10d",
+      "bytes": 83392,
+      "sha256": "6d72e9bd3974f46ba7c629e4566d55f3725b37b6e727368a7d0cd54b6099e436"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-g\\geometry\\export\\ligaments\\left-cardinal.10d",
+      "bytes": 9472,
+      "sha256": "f03746cd26857afe0cce5ebc7661edc8d268118add998fa13695969e39472309"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-g\\geometry\\export\\ligaments\\left-uterosacral.10d",
+      "bytes": 9472,
+      "sha256": "a14cf3ad8a911ecb7abcef0c1f8b36c52dbfa7e4da0ae7f312f90a6bdd2aee96"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-g\\geometry\\export\\ligaments\\right-cardinal.10d",
+      "bytes": 9472,
+      "sha256": "6220b336463c1f87d05e3704bbd3fe4926527b7088b6cab195d9ee0c53503e68"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-g\\geometry\\export\\ligaments\\right-uterosacral.10d",
+      "bytes": 9472,
+      "sha256": "8ab580e04c12941e6e823eb00f8561781700764fa998e19c9400a18dd78ae496"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-g\\geometry\\export\\stages\\ga06-gestational-sac-cast.10d",
+      "bytes": 16064,
+      "sha256": "f8a1dbdf2162cb77211ba2f35956c399ac357b73250c59eea63dac33b97c1785"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-g\\geometry\\export\\stages\\ga06-uterine-dissection.10d",
+      "bytes": 56000,
+      "sha256": "783e79439be56b52fd2604641609f48cc7efb86f21fd1f642cdd768b055b5755"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-g\\geometry\\export\\stages\\ga06-uterine-wall.10d",
+      "bytes": 72320,
+      "sha256": "d1c684a50bee8bf1706ff832f55fa6c82f013647886fcc0d2e6ffa656f769d1a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-f\\geometry\\export\\anatomy.10d",
+      "bytes": 141056,
+      "sha256": "a50e5fd32037317a2dbc5cc2ad280864d92201a33cbf25634674a3ae652372fe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-f\\geometry\\export\\baseline-endometrial-cervical-cast.10d",
+      "bytes": 29632,
+      "sha256": "e38191ec0bcee57525c39338e818b60520f28110e61ff3dbc79f843326a4a436"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-f\\geometry\\export\\baseline-endometrial-layer.10d",
+      "bytes": 60736,
+      "sha256": "e41e45e792a46335f02afb58e7addad01fd5b7bb064d22d8602f0b47fa56bcc7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-f\\geometry\\export\\baseline-suspension.10d",
+      "bytes": 213568,
+      "sha256": "57119ac6cca3b5884867217491b6c6cd9f231def76d716d35ab0e269e8320316"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-f\\geometry\\export\\baseline-uterus.10d",
+      "bytes": 58176,
+      "sha256": "48ffa737ada17412ad41df86b6d42bb89e7103fb14d899b18cd37a4697bb634e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-f\\geometry\\export\\ligament-tissue.10d",
+      "bytes": 70656,
+      "sha256": "356d9490565ebf5c30a4219213c16ff3027bc754cc723a29491fb70ac340819d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-f\\geometry\\export\\pelvic-basin.10d",
+      "bytes": 65856,
+      "sha256": "044e34662e03ab0fb2882d81449d24345c246e03aef40679c33a7d9d97535ab5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-f\\geometry\\export\\controls\\coronal-cardinal-ligament-sling.10d",
+      "bytes": 99200,
+      "sha256": "c5ccd2095e4eb7f90f93e93c8459f2cf27a2bca2c92bfbf9f20245966b659f5f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-f\\geometry\\export\\controls\\midsagittal-pelvic-brim-uterus.10d",
+      "bytes": 83392,
+      "sha256": "16acf5c68cfb4eef148d6f3842b677e9e46c0397995666251f67c1d608a6789a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-f\\geometry\\export\\ligaments\\left-cardinal.10d",
+      "bytes": 9472,
+      "sha256": "0297f463485d32de0d1fc10be03166c28303889c1a27d5ed2b8786b4c1028554"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-f\\geometry\\export\\ligaments\\left-uterosacral.10d",
+      "bytes": 9472,
+      "sha256": "a14cf3ad8a911ecb7abcef0c1f8b36c52dbfa7e4da0ae7f312f90a6bdd2aee96"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-f\\geometry\\export\\ligaments\\right-cardinal.10d",
+      "bytes": 9472,
+      "sha256": "71059192c292ad8bc652f37e500bd434df82a8e9fae49507a29a5b181686f420"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-f\\geometry\\export\\ligaments\\right-uterosacral.10d",
+      "bytes": 9472,
+      "sha256": "8ab580e04c12941e6e823eb00f8561781700764fa998e19c9400a18dd78ae496"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-f\\geometry\\export\\stages\\ga06-gestational-sac-cast.10d",
+      "bytes": 16064,
+      "sha256": "f8a1dbdf2162cb77211ba2f35956c399ac357b73250c59eea63dac33b97c1785"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-f\\geometry\\export\\stages\\ga06-uterine-dissection.10d",
+      "bytes": 56000,
+      "sha256": "783e79439be56b52fd2604641609f48cc7efb86f21fd1f642cdd768b055b5755"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-f\\geometry\\export\\stages\\ga06-uterine-wall.10d",
+      "bytes": 72320,
+      "sha256": "d1c684a50bee8bf1706ff832f55fa6c82f013647886fcc0d2e6ffa656f769d1a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-e\\geometry\\export\\anatomy.10d",
+      "bytes": 141632,
+      "sha256": "edbefeb422a38d954e4997452fb6d3fb84cbc875e15fb8d07072e9b8fad98c1e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-e\\geometry\\export\\baseline-endometrial-cervical-cast.10d",
+      "bytes": 29632,
+      "sha256": "e38191ec0bcee57525c39338e818b60520f28110e61ff3dbc79f843326a4a436"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-e\\geometry\\export\\baseline-endometrial-layer.10d",
+      "bytes": 60736,
+      "sha256": "e41e45e792a46335f02afb58e7addad01fd5b7bb064d22d8602f0b47fa56bcc7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-e\\geometry\\export\\baseline-suspension.10d",
+      "bytes": 213568,
+      "sha256": "57119ac6cca3b5884867217491b6c6cd9f231def76d716d35ab0e269e8320316"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-e\\geometry\\export\\baseline-uterus.10d",
+      "bytes": 58176,
+      "sha256": "48ffa737ada17412ad41df86b6d42bb89e7103fb14d899b18cd37a4697bb634e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-e\\geometry\\export\\ligament-tissue.10d",
+      "bytes": 70656,
+      "sha256": "356d9490565ebf5c30a4219213c16ff3027bc754cc723a29491fb70ac340819d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-e\\geometry\\export\\pelvic-basin.10d",
+      "bytes": 66368,
+      "sha256": "bc8c2ce9998331e3990cb466e1ecae6f5c27a9ec5d63b03f8165ca121e4a583f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-e\\geometry\\export\\controls\\coronal-cardinal-ligament-sling.10d",
+      "bytes": 99200,
+      "sha256": "4c9c9db11bc7b3f36ebf86bd553ded5d147fd15547a91c98162cbac0bd88b04b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-e\\geometry\\export\\controls\\midsagittal-pelvic-brim-uterus.10d",
+      "bytes": 83392,
+      "sha256": "3ca2937f524167a4daff6167df44ddb197b167aa01b9ceae6177aa0e2ed34c37"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-e\\geometry\\export\\ligaments\\left-cardinal.10d",
+      "bytes": 9472,
+      "sha256": "0297f463485d32de0d1fc10be03166c28303889c1a27d5ed2b8786b4c1028554"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-e\\geometry\\export\\ligaments\\left-uterosacral.10d",
+      "bytes": 9472,
+      "sha256": "a14cf3ad8a911ecb7abcef0c1f8b36c52dbfa7e4da0ae7f312f90a6bdd2aee96"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-e\\geometry\\export\\ligaments\\right-cardinal.10d",
+      "bytes": 9472,
+      "sha256": "71059192c292ad8bc652f37e500bd434df82a8e9fae49507a29a5b181686f420"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-e\\geometry\\export\\ligaments\\right-uterosacral.10d",
+      "bytes": 9472,
+      "sha256": "8ab580e04c12941e6e823eb00f8561781700764fa998e19c9400a18dd78ae496"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-e\\geometry\\export\\stages\\ga06-gestational-sac-cast.10d",
+      "bytes": 16064,
+      "sha256": "f8a1dbdf2162cb77211ba2f35956c399ac357b73250c59eea63dac33b97c1785"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-e\\geometry\\export\\stages\\ga06-uterine-dissection.10d",
+      "bytes": 56000,
+      "sha256": "783e79439be56b52fd2604641609f48cc7efb86f21fd1f642cdd768b055b5755"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-e\\geometry\\export\\stages\\ga06-uterine-wall.10d",
+      "bytes": 72320,
+      "sha256": "d1c684a50bee8bf1706ff832f55fa6c82f013647886fcc0d2e6ffa656f769d1a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-d\\geometry\\export\\anatomy.10d",
+      "bytes": 140736,
+      "sha256": "b83be97f4d5d0f96afdddd0e654f1bbee9ec15d5a274c8c7435cd0264da93402"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-d\\geometry\\export\\baseline-endometrial-cervical-cast.10d",
+      "bytes": 29632,
+      "sha256": "e38191ec0bcee57525c39338e818b60520f28110e61ff3dbc79f843326a4a436"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-d\\geometry\\export\\baseline-endometrial-layer.10d",
+      "bytes": 60736,
+      "sha256": "e41e45e792a46335f02afb58e7addad01fd5b7bb064d22d8602f0b47fa56bcc7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-d\\geometry\\export\\baseline-suspension.10d",
+      "bytes": 213568,
+      "sha256": "a3d503ac9bd898058938ad61e4b7ecb2102422dc9a8d2b5b2792f2eaae447341"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-d\\geometry\\export\\baseline-uterus.10d",
+      "bytes": 58176,
+      "sha256": "48ffa737ada17412ad41df86b6d42bb89e7103fb14d899b18cd37a4697bb634e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-d\\geometry\\export\\ligament-tissue.10d",
+      "bytes": 70656,
+      "sha256": "c6b1de4c556b3c8b25d254cfafa26ab54a05c6fe6605150ccf17ae865d0d8b62"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-d\\geometry\\export\\pelvic-basin.10d",
+      "bytes": 65536,
+      "sha256": "69545d07e5f9c91c7dff46f05a9700b922d73f5a74b0a4c9fa11c7fdd35caac5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-d\\geometry\\export\\controls\\coronal-cardinal-ligament-sling.10d",
+      "bytes": 100800,
+      "sha256": "0daf2d13ec57d2798e31f9f7091b46073756730f8fe62b4165b4d472c9af3aa7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-d\\geometry\\export\\controls\\midsagittal-pelvic-brim-uterus.10d",
+      "bytes": 83392,
+      "sha256": "078c36f66e754785fffba6aace6779dfe9274f6e2d15cc410b3d2ba0818240e3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-d\\geometry\\export\\ligaments\\left-cardinal.10d",
+      "bytes": 9472,
+      "sha256": "c35f9c072974ad63642c8f486262106ce3d2aae9371408fc328e03c67d249abf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-d\\geometry\\export\\ligaments\\left-uterosacral.10d",
+      "bytes": 9472,
+      "sha256": "a14cf3ad8a911ecb7abcef0c1f8b36c52dbfa7e4da0ae7f312f90a6bdd2aee96"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-d\\geometry\\export\\ligaments\\right-cardinal.10d",
+      "bytes": 9472,
+      "sha256": "1a5773bc38df60bb5845e83b9f901668458a740ca79e359a745659662c4f2a99"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-d\\geometry\\export\\ligaments\\right-uterosacral.10d",
+      "bytes": 9472,
+      "sha256": "8ab580e04c12941e6e823eb00f8561781700764fa998e19c9400a18dd78ae496"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-d\\geometry\\export\\stages\\ga06-gestational-sac-cast.10d",
+      "bytes": 16064,
+      "sha256": "f8a1dbdf2162cb77211ba2f35956c399ac357b73250c59eea63dac33b97c1785"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-d\\geometry\\export\\stages\\ga06-uterine-dissection.10d",
+      "bytes": 56000,
+      "sha256": "783e79439be56b52fd2604641609f48cc7efb86f21fd1f642cdd768b055b5755"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-d\\geometry\\export\\stages\\ga06-uterine-wall.10d",
+      "bytes": 72320,
+      "sha256": "d1c684a50bee8bf1706ff832f55fa6c82f013647886fcc0d2e6ffa656f769d1a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-c\\geometry\\export\\anatomy.10d",
+      "bytes": 140736,
+      "sha256": "b83be97f4d5d0f96afdddd0e654f1bbee9ec15d5a274c8c7435cd0264da93402"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-c\\geometry\\export\\baseline-endometrial-cervical-cast.10d",
+      "bytes": 29632,
+      "sha256": "e38191ec0bcee57525c39338e818b60520f28110e61ff3dbc79f843326a4a436"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-c\\geometry\\export\\baseline-endometrial-layer.10d",
+      "bytes": 60736,
+      "sha256": "e41e45e792a46335f02afb58e7addad01fd5b7bb064d22d8602f0b47fa56bcc7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-c\\geometry\\export\\baseline-suspension.10d",
+      "bytes": 213568,
+      "sha256": "a3d503ac9bd898058938ad61e4b7ecb2102422dc9a8d2b5b2792f2eaae447341"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-c\\geometry\\export\\baseline-uterus.10d",
+      "bytes": 58176,
+      "sha256": "48ffa737ada17412ad41df86b6d42bb89e7103fb14d899b18cd37a4697bb634e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-c\\geometry\\export\\ligament-tissue.10d",
+      "bytes": 70656,
+      "sha256": "c6b1de4c556b3c8b25d254cfafa26ab54a05c6fe6605150ccf17ae865d0d8b62"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-c\\geometry\\export\\pelvic-basin.10d",
+      "bytes": 65536,
+      "sha256": "69545d07e5f9c91c7dff46f05a9700b922d73f5a74b0a4c9fa11c7fdd35caac5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-c\\geometry\\export\\controls\\coronal-cardinal-ligament-sling.10d",
+      "bytes": 119296,
+      "sha256": "105a1300732ede64e9656c5639ba22a1774352b1fed96ae20fe2abbad2282396"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-c\\geometry\\export\\controls\\midsagittal-pelvic-brim-uterus.10d",
+      "bytes": 83392,
+      "sha256": "078c36f66e754785fffba6aace6779dfe9274f6e2d15cc410b3d2ba0818240e3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-c\\geometry\\export\\ligaments\\left-cardinal.10d",
+      "bytes": 9472,
+      "sha256": "c35f9c072974ad63642c8f486262106ce3d2aae9371408fc328e03c67d249abf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-c\\geometry\\export\\ligaments\\left-uterosacral.10d",
+      "bytes": 9472,
+      "sha256": "a14cf3ad8a911ecb7abcef0c1f8b36c52dbfa7e4da0ae7f312f90a6bdd2aee96"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-c\\geometry\\export\\ligaments\\right-cardinal.10d",
+      "bytes": 9472,
+      "sha256": "1a5773bc38df60bb5845e83b9f901668458a740ca79e359a745659662c4f2a99"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-c\\geometry\\export\\ligaments\\right-uterosacral.10d",
+      "bytes": 9472,
+      "sha256": "8ab580e04c12941e6e823eb00f8561781700764fa998e19c9400a18dd78ae496"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-c\\geometry\\export\\stages\\ga06-gestational-sac-cast.10d",
+      "bytes": 16064,
+      "sha256": "f8a1dbdf2162cb77211ba2f35956c399ac357b73250c59eea63dac33b97c1785"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-c\\geometry\\export\\stages\\ga06-uterine-dissection.10d",
+      "bytes": 56000,
+      "sha256": "783e79439be56b52fd2604641609f48cc7efb86f21fd1f642cdd768b055b5755"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-c\\geometry\\export\\stages\\ga06-uterine-wall.10d",
+      "bytes": 72320,
+      "sha256": "d1c684a50bee8bf1706ff832f55fa6c82f013647886fcc0d2e6ffa656f769d1a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-b\\geometry\\export\\anatomy.10d",
+      "bytes": 140480,
+      "sha256": "ad0072a98413ca68d73a56ffe1653dc89d129762c5e4ef6a0273f5d3817661b2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-b\\geometry\\export\\baseline-endometrial-cervical-cast.10d",
+      "bytes": 29632,
+      "sha256": "e38191ec0bcee57525c39338e818b60520f28110e61ff3dbc79f843326a4a436"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-b\\geometry\\export\\baseline-endometrial-layer.10d",
+      "bytes": 60736,
+      "sha256": "e41e45e792a46335f02afb58e7addad01fd5b7bb064d22d8602f0b47fa56bcc7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-b\\geometry\\export\\baseline-suspension.10d",
+      "bytes": 213568,
+      "sha256": "f4565a40fd9217ae342066f9726b073daa91ffb19054a67b159a7ae939c7d83d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-b\\geometry\\export\\baseline-uterus.10d",
+      "bytes": 58176,
+      "sha256": "48ffa737ada17412ad41df86b6d42bb89e7103fb14d899b18cd37a4697bb634e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-b\\geometry\\export\\ligament-tissue.10d",
+      "bytes": 70656,
+      "sha256": "607f0829df33edc41a6d87e834fa4ee08e72a68d862411bd58464a939ba9f4fd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-b\\geometry\\export\\pelvic-basin.10d",
+      "bytes": 65024,
+      "sha256": "94058d722f545ac666787018f789de148d413229ce16804a9a6ae296c8883d55"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-b\\geometry\\export\\controls\\coronal-cardinal-ligament-sling.10d",
+      "bytes": 119488,
+      "sha256": "d88fa387abeaf956ebe6a80e561a868bbecd94e06c23ac0e5f2d16df585e1b12"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-b\\geometry\\export\\controls\\midsagittal-pelvic-brim-uterus.10d",
+      "bytes": 83392,
+      "sha256": "1d3e223373dcfb772f2e77be49a4e9dae8809d1819275b26bb669fe5ee451606"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-b\\geometry\\export\\ligaments\\left-cardinal.10d",
+      "bytes": 9472,
+      "sha256": "312107af857a04af39817e67933ef1d240a52e3bab7bae7739a6b7b7261433f3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-b\\geometry\\export\\ligaments\\left-uterosacral.10d",
+      "bytes": 9472,
+      "sha256": "a14cf3ad8a911ecb7abcef0c1f8b36c52dbfa7e4da0ae7f312f90a6bdd2aee96"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-b\\geometry\\export\\ligaments\\right-cardinal.10d",
+      "bytes": 9472,
+      "sha256": "18e7abd69235a5e3fbc7946ed3d0bd5adb6b257c639baa0b3ad4415251d07a8c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-b\\geometry\\export\\ligaments\\right-uterosacral.10d",
+      "bytes": 9472,
+      "sha256": "8ab580e04c12941e6e823eb00f8561781700764fa998e19c9400a18dd78ae496"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-b\\geometry\\export\\stages\\ga06-gestational-sac-cast.10d",
+      "bytes": 16064,
+      "sha256": "f8a1dbdf2162cb77211ba2f35956c399ac357b73250c59eea63dac33b97c1785"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-b\\geometry\\export\\stages\\ga06-uterine-dissection.10d",
+      "bytes": 56000,
+      "sha256": "783e79439be56b52fd2604641609f48cc7efb86f21fd1f642cdd768b055b5755"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-b\\geometry\\export\\stages\\ga06-uterine-wall.10d",
+      "bytes": 72320,
+      "sha256": "d1c684a50bee8bf1706ff832f55fa6c82f013647886fcc0d2e6ffa656f769d1a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-a\\geometry\\export\\anatomy.10d",
+      "bytes": 140480,
+      "sha256": "e77270c2eea70052f3509041124e32371393c2bd6fe6a65f0bd36a7487274b47"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-a\\geometry\\export\\baseline-endometrial-cervical-cast.10d",
+      "bytes": 29632,
+      "sha256": "e38191ec0bcee57525c39338e818b60520f28110e61ff3dbc79f843326a4a436"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-a\\geometry\\export\\baseline-endometrial-layer.10d",
+      "bytes": 60736,
+      "sha256": "e41e45e792a46335f02afb58e7addad01fd5b7bb064d22d8602f0b47fa56bcc7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-a\\geometry\\export\\baseline-suspension.10d",
+      "bytes": 213568,
+      "sha256": "43e83407dc222215c896fcf1215ea55e1a383bd3cb1f640531fc5b4bc915f218"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-a\\geometry\\export\\baseline-uterus.10d",
+      "bytes": 58176,
+      "sha256": "48ffa737ada17412ad41df86b6d42bb89e7103fb14d899b18cd37a4697bb634e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-a\\geometry\\export\\ligament-tissue.10d",
+      "bytes": 70656,
+      "sha256": "93edf15519cd3e9ba294011eb72e29bb99102e2524afbaefae2dece98a7a3b52"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-a\\geometry\\export\\pelvic-basin.10d",
+      "bytes": 65024,
+      "sha256": "94058d722f545ac666787018f789de148d413229ce16804a9a6ae296c8883d55"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-a\\geometry\\export\\controls\\coronal-cardinal-ligament-sling.10d",
+      "bytes": 119488,
+      "sha256": "7ab0ac3c46bdc71f06d8702426fb13c48ff2f7cf6de33620e09bb98ea3bf930d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-a\\geometry\\export\\controls\\midsagittal-pelvic-brim-uterus.10d",
+      "bytes": 83392,
+      "sha256": "1e4a5929a665ae177b923e188b7749dac657ab6f83ac303e9cfee32ffbef3af9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-a\\geometry\\export\\ligaments\\left-cardinal.10d",
+      "bytes": 9472,
+      "sha256": "ee8743b9114acb8f7a026614f3861479ca32d5bb83cfdc4604f587b86db5dfea"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-a\\geometry\\export\\ligaments\\left-uterosacral.10d",
+      "bytes": 9472,
+      "sha256": "39b67831a6632067e7fe3f8d6ff8cb655ec6666004347b11a1d6fed472a7ff5f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-a\\geometry\\export\\ligaments\\right-cardinal.10d",
+      "bytes": 9472,
+      "sha256": "d324d1ccd5ab211ee2847a8453932819d4e3a3f1de406b399b428511f702416f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-a\\geometry\\export\\ligaments\\right-uterosacral.10d",
+      "bytes": 9472,
+      "sha256": "0d08c922174f31163c47bc4ded208036945a7da249ea8df88e3ca8b6b656a6bd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-a\\geometry\\export\\stages\\ga06-gestational-sac-cast.10d",
+      "bytes": 16064,
+      "sha256": "f8a1dbdf2162cb77211ba2f35956c399ac357b73250c59eea63dac33b97c1785"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-a\\geometry\\export\\stages\\ga06-uterine-dissection.10d",
+      "bytes": 56000,
+      "sha256": "783e79439be56b52fd2604641609f48cc7efb86f21fd1f642cdd768b055b5755"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-geometry-a\\geometry\\export\\stages\\ga06-uterine-wall.10d",
+      "bytes": 72320,
+      "sha256": "d1c684a50bee8bf1706ff832f55fa6c82f013647886fcc0d2e6ffa656f769d1a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-copy-path-limit\\section-sources\\maternal-true-pelvic-cavity-lumen\\export\\maternal-true-pelvic-cavity-lumen.10d",
+      "bytes": 460160,
+      "sha256": "1c251e2b6df43af1037998ac925764df4a2f1e7f1c369a6353351022ec37cf93"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-copy-path-limit\\section-sources\\baseline-endometrial-endocervical-lumen\\export\\baseline-endometrial-endocervical-lumen.10d",
+      "bytes": 1127296,
+      "sha256": "85e4445099f9a5ee52987e912577145cea1ead04ce83adf3fa3b439ae343e415"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\strict\\export\\baseline-endometrial-cervical-cast.10d",
+      "bytes": 29632,
+      "sha256": "e38191ec0bcee57525c39338e818b60520f28110e61ff3dbc79f843326a4a436"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\strict\\export\\baseline-endometrial-endocervical-lumen.10d",
+      "bytes": 1127296,
+      "sha256": "85e4445099f9a5ee52987e912577145cea1ead04ce83adf3fa3b439ae343e415"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\strict\\export\\baseline-endometrial-layer.10d",
+      "bytes": 60736,
+      "sha256": "e41e45e792a46335f02afb58e7addad01fd5b7bb064d22d8602f0b47fa56bcc7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\strict\\export\\baseline-suspension.10d",
+      "bytes": 213568,
+      "sha256": "5194c2858c303eed0e5c672b565b3c8b3c2c17e88a02388246737d4de82786ca"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\strict\\export\\baseline-uterus.10d",
+      "bytes": 58176,
+      "sha256": "48ffa737ada17412ad41df86b6d42bb89e7103fb14d899b18cd37a4697bb634e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\strict\\export\\ligament-tissue.10d",
+      "bytes": 70656,
+      "sha256": "4235fb99cf5ef8721645d99ce3e78da780f1ec9b80be0a9a6e15a72d4e6b80c7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\strict\\export\\maternal-baseline-gynecoid-pelvic-brim-uterosacral-cardinal-ligaments-and-nonpregnant-to-early-gravid-uterus-skl2.10d",
+      "bytes": 465536,
+      "sha256": "e3310241c1e194551cbd011927f5a02478c44e54bca9552bc7150056eb903e06"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\strict\\export\\maternal-true-pelvic-cavity-lumen.10d",
+      "bytes": 460160,
+      "sha256": "1c251e2b6df43af1037998ac925764df4a2f1e7f1c369a6353351022ec37cf93"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\strict\\export\\pelvic-basin.10d",
+      "bytes": 65536,
+      "sha256": "03e60943cbad712f89e855de9281b5b6e24d308b4a439ed0d7cdb6c2a6edec31"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\strict\\export\\controls\\coronal-cardinal-ligament-sling.10d",
+      "bytes": 100224,
+      "sha256": "9fbaa6855b67003b4ad9ddfeaaf17683b20879a1f00d278c91d2a9ce841bd901"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\strict\\export\\controls\\midsagittal-pelvic-brim-uterus.10d",
+      "bytes": 83392,
+      "sha256": "6d72e9bd3974f46ba7c629e4566d55f3725b37b6e727368a7d0cd54b6099e436"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\strict\\export\\ligaments\\left-cardinal.10d",
+      "bytes": 9472,
+      "sha256": "f03746cd26857afe0cce5ebc7661edc8d268118add998fa13695969e39472309"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\strict\\export\\ligaments\\left-uterosacral.10d",
+      "bytes": 9472,
+      "sha256": "a14cf3ad8a911ecb7abcef0c1f8b36c52dbfa7e4da0ae7f312f90a6bdd2aee96"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\strict\\export\\ligaments\\right-cardinal.10d",
+      "bytes": 9472,
+      "sha256": "6220b336463c1f87d05e3704bbd3fe4926527b7088b6cab195d9ee0c53503e68"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\strict\\export\\ligaments\\right-uterosacral.10d",
+      "bytes": 9472,
+      "sha256": "8ab580e04c12941e6e823eb00f8561781700764fa998e19c9400a18dd78ae496"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\strict\\export\\stages\\ga06-gestational-sac-cast.10d",
+      "bytes": 16064,
+      "sha256": "f8a1dbdf2162cb77211ba2f35956c399ac357b73250c59eea63dac33b97c1785"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\strict\\export\\stages\\ga06-uterine-dissection.10d",
+      "bytes": 56000,
+      "sha256": "783e79439be56b52fd2604641609f48cc7efb86f21fd1f642cdd768b055b5755"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\strict\\export\\stages\\ga06-uterine-wall.10d",
+      "bytes": 72320,
+      "sha256": "d1c684a50bee8bf1706ff832f55fa6c82f013647886fcc0d2e6ffa656f769d1a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\strict\\export\\semantics\\element.q42",
+      "bytes": 11574,
+      "sha256": "0620e6f8a7293361143ba8d57464af890ffb670d0ee1a3661541a93dbf8c3165"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\strict\\export\\semantics\\maternal-baseline-gynecoid-pelvic-brim-uterosacral-cardinal-ligaments-and-nonpregnant-to-early-gravid-uterus-skl2.q42",
+      "bytes": 11574,
+      "sha256": "f354016fb777b90cdd8049fef4e1be88fc1a125c03d4db8702bdd65d636d9aa7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-shot-test\\supplement-preview\\superior-inlet-shot-recipe.json",
+      "bytes": 774,
+      "sha256": "5b98b2abc4075204ff45ba248914f5b10014a8632156257766f3f77aaf059dcd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-uterine-field-a\\section-sources\\baseline-endometrial-endocervical-lumen\\export\\sections\\midsagittal-pelvic-brim-uterus.json",
+      "bytes": 1355,
+      "sha256": "c7fe5cb4451d5d0f96b0f2c45537c68400bf21017c715b5d9f69c11f7751ae2c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-copy-path-limit\\section-sources\\baseline-endometrial-endocervical-lumen\\export\\sections\\midsagittal-pelvic-brim-uterus.json",
+      "bytes": 1355,
+      "sha256": "c7fe5cb4451d5d0f96b0f2c45537c68400bf21017c715b5d9f69c11f7751ae2c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\strict\\export\\sections\\midsagittal-pelvic-brim-uterus.json",
+      "bytes": 1355,
+      "sha256": "c7fe5cb4451d5d0f96b0f2c45537c68400bf21017c715b5d9f69c11f7751ae2c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-uterine-field-a\\section-sources\\baseline-endometrial-endocervical-lumen\\export\\sections\\coronal-cardinal-ligament-sling.json",
+      "bytes": 1354,
+      "sha256": "a0cae09c3e679276628db91344eb69f51cb954e48d1f32727aa07570a41282ad"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\native-copy-path-limit\\section-sources\\baseline-endometrial-endocervical-lumen\\export\\sections\\coronal-cardinal-ligament-sling.json",
+      "bytes": 1354,
+      "sha256": "a0cae09c3e679276628db91344eb69f51cb954e48d1f32727aa07570a41282ad"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\maternal-base-pelvis-r2\\canonical\\strict\\export\\sections\\coronal-cardinal-ligament-sling.json",
+      "bytes": 1354,
+      "sha256": "a0cae09c3e679276628db91344eb69f51cb954e48d1f32727aa07570a41282ad"
+    }
+  ],
+  "mismatches": [],
+  "verdict": "MATCH",
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+}
